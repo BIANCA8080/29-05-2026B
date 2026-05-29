@@ -4,19 +4,18 @@ import java.util.Stack;
 
 public class EvaluadorRecursivo {
 
-    // Método auxiliar para las prioridades de los operadores
-    private static int obtenerPrioridad(char op) {
+private static int obtenerPrioridad(char op) {
         if (op == '+' || op == '-') return 1;
         if (op == '*' || op == '/') return 2;
         return -1;
     }
 
-    // EL MÉTODO DE TU INGENIERO 1: Convierte de Infix a Postfix
+   
     public static String convertirApostfix(String infix) {
         StringBuilder resultado = new StringBuilder();
         Stack<Character> pila = new Stack<>();
 
-        // Quitamos espacios en blanco
+       
         infix = infix.replaceAll("\\s+", "");
 
         for (int i = 0; i < infix.length(); i++) {
@@ -49,7 +48,7 @@ public class EvaluadorRecursivo {
         return resultado.toString().trim();
     }
 
-    // EL MÉTODO DE TU INGENIERO 2: Resuelve la expresión Postfix
+    
     public static String resolverExpresionPostfix(String postfix) {
         Stack<Double> pila = new Stack<>();
         String[] tokens = postfix.split("\\s+");
