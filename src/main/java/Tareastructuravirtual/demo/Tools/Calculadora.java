@@ -43,7 +43,7 @@ public class Calculadora {
         return resultado.toString();
     }
 
-    // NUEVO MÉTODO: Evalúa la expresión postfix y devuelve el número con decimales (.0)
+   
     public static String resolverExpresionPostfix(String postfix) {
         Stack<Double> pila = new Stack<>();
         
